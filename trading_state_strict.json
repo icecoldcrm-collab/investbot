@@ -1,5 +1,5 @@
 {
-    "last_run_date": "2026-12-26",
+    "last_run_date": "2026-12-29",
     "models": {
         "Model_A_HeatwaveFocus": {
             "total_trades": 8,
@@ -540,13 +540,18 @@
                     "date": "2026-12-26",
                     "portfolio_value": 5926.59,
                     "return_pct": -1.22
+                },
+                {
+                    "date": "2026-12-29",
+                    "portfolio_value": 5926.59,
+                    "return_pct": -1.22
                 }
             ],
             "parameters": {
-                "rain_buy": 11.72,
-                "wind_buy": 23.29,
-                "temp_buy": 31.65,
-                "rain_sell": 2.97
+                "rain_buy": 13.34,
+                "wind_buy": 20.05,
+                "temp_buy": 32.6,
+                "rain_sell": 2.79
             }
         },
         "Model_B_StormChase": {
@@ -1088,13 +1093,18 @@
                     "date": "2026-12-26",
                     "portfolio_value": 5911.32,
                     "return_pct": -1.48
+                },
+                {
+                    "date": "2026-12-29",
+                    "portfolio_value": 5911.32,
+                    "return_pct": -1.48
                 }
             ],
             "parameters": {
-                "rain_buy": 11.43,
-                "wind_buy": 19.8,
-                "temp_buy": 39.2,
-                "rain_sell": 3.04
+                "rain_buy": 12.29,
+                "wind_buy": 24.34,
+                "temp_buy": 36.65,
+                "rain_sell": 3.11
             }
         },
         "Model_C_Aggressive": {
@@ -1636,13 +1646,18 @@
                     "date": "2026-12-26",
                     "portfolio_value": 5892.55,
                     "return_pct": -1.79
+                },
+                {
+                    "date": "2026-12-29",
+                    "portfolio_value": 5892.55,
+                    "return_pct": -1.79
                 }
             ],
             "parameters": {
-                "rain_buy": 11.26,
-                "wind_buy": 23.56,
-                "temp_buy": 32.53,
-                "rain_sell": 2.69
+                "rain_buy": 12.02,
+                "wind_buy": 21.75,
+                "temp_buy": 31.22,
+                "rain_sell": 3.44
             }
         },
         "Model_D_Conservative": {
@@ -2182,6 +2197,11 @@
                 },
                 {
                     "date": "2026-12-26",
+                    "portfolio_value": 6000.0,
+                    "return_pct": 0.0
+                },
+                {
+                    "date": "2026-12-29",
                     "portfolio_value": 6000.0,
                     "return_pct": 0.0
                 }
@@ -2732,13 +2752,18 @@
                     "date": "2026-12-26",
                     "portfolio_value": 5964.46,
                     "return_pct": -0.59
+                },
+                {
+                    "date": "2026-12-29",
+                    "portfolio_value": 5964.46,
+                    "return_pct": -0.59
                 }
             ],
             "parameters": {
-                "rain_buy": 12.93,
-                "wind_buy": 22.64,
-                "temp_buy": 37.69,
-                "rain_sell": 2.87
+                "rain_buy": 12.71,
+                "wind_buy": 18.73,
+                "temp_buy": 30.29,
+                "rain_sell": 2.8
             }
         }
     }
